@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand: #d1d894;
+  --ink: #1b1b1b;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: var(--ink);
+  background: #fff
+}
+
+.hero {
+  background: var(--brand);
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e9eaec;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, .02);
+  padding: 24px
+}
+
+.input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #e4e5e7;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px
+}
+
+.textarea {
+  width: 100%;
+  min-height: 120px;
+  border: 1px solid #e4e5e7;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px
+}
+
+.label {
+  font-size: 12px;
+  margin: 8px 0 6px;
+  opacity: .8
+}
+
+.error {
+  color: #b00020;
+  font-size: 12px;
+  margin-top: 4px
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+
+.topspace {
+  margin-top: 24px
 }
